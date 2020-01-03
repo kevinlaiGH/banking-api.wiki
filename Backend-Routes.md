@@ -1,7 +1,3 @@
-Welcome to the banking-api wiki!
-
-# Backend Routes
-
 ## API Endpoints
 
 ### `api`
