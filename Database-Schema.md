@@ -1,8 +1,20 @@
 ## `users`
-| column name       | data type | details                   |
+| column name       | type .    | details                   |
 |:------------------|:---------:|:--------------------------|
-| `id`              | integer   | not null, primary key     |
-| `firstname`       | string    | not null                  |
-| `lastname`        | string    | not null                  |
-| `email`           | string    | not null, indexed, unique |         
-| `password`        | string    | not null                  |
+| `id`              | integer   | required: true            |
+| `firstname`       | string    | required: true            |
+| `lastname`        | string    | required: true            |
+| `email`           | string    | required: true            |         
+| `password`        | string    | required: true            |
+| `balance`         | integer   | default: 0                |
+
+## `accounts`
+| column name       | type .    | details                   |
+|:------------------|:---------:|:--------------------------|
+| `userId`          | integer   |                           |
+| `bsb`             | integer   | required: true            |
+| `accountNumber`   | integer   | required: true            |
+| `accountName`     | string    | required: true            |         
+| `accountType`     | string    |                           |
+
+
