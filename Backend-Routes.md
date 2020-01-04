@@ -12,4 +12,4 @@
 + `GET /api/account` - check balance
 + `POST /api/account/withdraw` - withdraw money
 + `POST /api/account/deposit` - deposit money
-+ `POST /api/account/deposit` - send money to another account
++ `POST /api/account/send` - send money to another account
