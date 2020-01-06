@@ -2,6 +2,8 @@
 
 ### `api`
 + `GET /api` - list all the accounts that user has
+
+### `register`
 + `POST /api/register` - sign up
 
 ### `login/logout`
