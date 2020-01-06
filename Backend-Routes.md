@@ -4,7 +4,7 @@
 + `GET /api` - list all the accounts that user has
 + `POST /api/register` - sign up
 
-### `login`
+### `login/logout`
 + `POST /api/login` - log in
 + `POST /api/logout` - log out
 
