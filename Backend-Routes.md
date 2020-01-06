@@ -6,7 +6,7 @@
 
 ### `login`
 + `POST /api/login` - log in
-+ `DELETE /api/login` - log out
++ `POST /api/logout` - log out
 
 ### `account`
 + `GET /api/account/balance` - check balance
