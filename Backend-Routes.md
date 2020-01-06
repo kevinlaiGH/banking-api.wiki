@@ -9,7 +9,7 @@
 + `DELETE /api/login` - log out
 
 ### `account`
-+ `GET /api/account` - check balance
++ `GET /api/account/balance` - check balance
 + `POST /api/account/withdraw` - withdraw money
 + `POST /api/account/deposit` - deposit money
 + `POST /api/account/send` - send money to another account
